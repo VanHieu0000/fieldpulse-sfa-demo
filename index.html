@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FieldPulse SFA - One day in the field</title>
+<meta name="description" content="Sales force automation demo: attendance, visits, orders, stockist stock and manager dashboard for field sales teams.">
+<meta name="theme-color" content="#0E1B4D">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ TOP BAR: the day clock ============ -->
+<header class="topbar" id="topbar">
+  <a class="brand" href="#hero" aria-label="FieldPulse home">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#0E1B4D"/><path d="M5 17h6l3-7 4 13 3-8 2 2h4" fill="none" stroke="#F5A524" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span>FieldPulse</span>
+  </a>
+  <div class="dayclock" aria-label="Time of day in the story">
+    <svg class="arc" viewBox="0 0 120 40" aria-hidden="true">
+      <path d="M6 36 Q60 -14 114 36" fill="none" stroke="currentColor" stroke-opacity=".25" stroke-width="1.5" stroke-dasharray="2 4"/>
+      <circle id="sun" cx="6" cy="36" r="5"/>
+    </svg>
+    <span class="clock mono" id="clock">09:00 AM</span>
+    <span class="clock-label" id="clockLabel">Check-in</span>
+  </div>
+  <nav class="navlinks">
+    <a href="#visit">Visits</a><a href="#stock">Stock</a><a href="#manager">Dashboard</a><a href="#try" class="btn-pill">Try the app</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- ============ 1. HERO 09:00 ============ -->
+<section class="hero" id="hero" data-time="09:00 AM" data-label="Check-in" data-sun="0.02">
+  <div class="hero-bg"><img src="assets/img/dawn-rumi.jpg" alt="Rumi Darwaza, Lucknow, in morning light"></div>
+  <div class="hero-shade"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="dot live"></span> Lucknow &middot; 09:00 AM &middot; Day starts</p>
+      <h1 class="split">50 people in the field.<br><em>One app</em> in every pocket.</h1>
+      <p class="lead">Attendance, visits, calls, follow-ups, orders and stockist stock. Your sales team records it on the spot, and you see all of it tonight.</p>
+      <div class="hero-stats">
+        <div><b class="mono" data-count="46">0</b><span>/50 checked in</span></div>
+        <div><b class="mono" data-count="212">0</b><span>visits planned</span></div>
+        <div><b class="mono" data-count="18">0</b><span>stockists on beat</span></div>
+      </div>
+      <a href="#attendance" class="scroll-cue"><span></span> Scroll through one working day</a>
+    </div>
+    <div class="phone-stage">
+      <div class="phone" id="heroPhone"><div class="phone-screen" data-screen="home"></div></div>
+      <div class="float-card fc1"><span class="pin"></span><div><b>Rahul V.</b><small>checked in &middot; Aminabad</small></div></div>
+      <div class="float-card fc2"><span class="tick">&#10003;</span><div><b>Order &#8377;12,480</b><small>Sharma General Store</small></div></div>
+    </div>
+  </div>
+  <div class="ticker" aria-hidden="true"><div class="ticker-track" id="ticker"></div></div>
+</section>
+
+<!-- ============ 2. ATTENDANCE 09:05 ============ -->
+<section class="chapter" id="attendance" data-time="09:05 AM" data-label="Attendance" data-sun="0.08">
+  <div class="wrap chapter-grid">
+    <div class="chapter-copy">
+      <span class="time-tag mono">09:05 AM</span>
+      <h2>Check-in that can't be faked.</h2>
+      <p>Selfie plus GPS location plus time, in one tap. If someone checks in from home, the map shows it.</p>
+      <ul class="ticks">
+        <li>Selfie attendance with live GPS pin</li>
+        <li>Late marks and half-days worked out automatically</li>
+        <li>Check-out closes the day with total km on beat</li>
+      </ul>
+      <p class="hint">Tap <b>Check in</b> on the phone &rarr;</p>
+    </div>
+    <div class="phone-stage">
+      <div class="phone"><div class="phone-screen" data-screen="attendance"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3. VISIT 10:30 ============ -->
+<section class="chapter photo-chapter" id="visit" data-time="10:30 AM" data-label="Retailer visit" data-sun="0.25">
+  <div class="photo-band"><img src="assets/img/kirana.jpg" alt="Kirana stores on an Indian street" class="parallax"></div>
+  <div class="wrap chapter-grid reverse">
+    <div class="phone-stage">
+      <div class="phone"><div class="phone-screen" data-screen="visit"></div></div>
+    </div>
+    <div class="chapter-copy card-glass">
+      <span class="time-tag mono">10:30 AM</span>
+      <h2>Every visit, call and follow-up, saved on the spot.</h2>
+      <p>Notes, next follow-up date, contact person, shop location, photos, documents, and the customer's signature, all attached to the right customer.</p>
+      <ul class="ticks">
+        <li>Visit / Call / Follow-up in one form</li>
+        <li>Shelf photos and PDFs attached to the visit</li>
+        <li>Customer signs on the screen</li>
+      </ul>
+      <p class="hint">Try it: <b>sign on the phone</b> with your mouse or finger.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4. ORDER 12:00 ============ -->
+<section class="chapter" id="order" data-time="12:00 PM" data-label="Order booking" data-sun="0.42">
+  <div class="wrap chapter-grid">
+    <div class="chapter-copy">
+      <span class="time-tag mono">12:00 PM</span>
+      <h2>The order is booked before he leaves the counter.</h2>
+      <p>Product list with schemes, quantity steppers and a live total. No paper, no evening WhatsApp photos, no wrong rates.</p>
+      <ul class="ticks">
+        <li>Price list and schemes from head office</li>
+        <li>Order goes to the stockist straight away</li>
+        <li>Works with no network and syncs later</li>
+      </ul>
+      <p class="hint">Change the quantities and watch the total &rarr;</p>
+    </div>
+    <div class="phone-stage">
+      <figure class="side-photo"><img src="assets/img/supermart.jpg" alt="A super mart in India"></figure>
+      <div class="phone"><div class="phone-screen" data-screen="order"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5. STOCK CHAIN 14:00 (WOW) ============ -->
+<section class="stock" id="stock" data-time="02:00 PM" data-label="Stockist visit" data-sun="0.6">
+  <div class="stock-pin">
+    <div class="stock-head wrap">
+      <span class="time-tag mono light">02:00 PM &middot; ASM at the stockist</span>
+      <h2>Watch your stock move<br>down the whole chain.</h2>
+      <p>The ASM enters stock for the stockist. The app works out secondary sales by itself and updates the chain.</p>
+    </div>
+    <div class="chain3d" id="chain3d">
+      <canvas id="chainCanvas" aria-label="3D stock chain from super stockist to retailer"></canvas>
+      <div class="chain-labels" id="chainLabels"></div>
+      <div class="chain-fallback" id="chainFallback" hidden>
+        <ol><li>Super Stockist</li><li>C&amp;F</li><li>Distributor</li><li>Stockist</li><li>Retailer</li></ol>
+      </div>
+    </div>
+    <div class="stock-side">
+      <div class="phone small"><div class="phone-screen" data-screen="stock"></div></div>
+      <p class="hint light">Change <b>Closing</b> stock: secondary sales and the 3D stack update live.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 6. FOLLOW-UPS 16:00 ============ -->
+<section class="chapter photo-chapter warm" id="followups" data-time="04:00 PM" data-label="Follow-ups" data-sun="0.75">
+  <div class="photo-band"><img src="assets/img/hazratganj.jpg" alt="Evening traffic at Hazratganj, Lucknow" class="parallax"></div>
+  <div class="wrap chapter-grid">
+    <div class="chapter-copy card-glass">
+      <span class="time-tag mono">04:00 PM</span>
+      <h2>No follow-up is forgotten again.</h2>
+      <p>Every "come back on Friday" turns into a reminder on the right person's phone, and the manager sees anything overdue.</p>
+      <ul class="ticks">
+        <li>Reminders for the next follow-up date</li>
+        <li>Today / Overdue / Upcoming lists</li>
+        <li>Call or open in Maps with one tap</li>
+      </ul>
+    </div>
+    <div class="phone-stage notif-stage">
+      <div class="phone"><div class="phone-screen" data-screen="reminders"></div></div>
+      <div class="notifs" id="notifs"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 7. MANAGER 19:00 ============ -->
+<section class="manager" id="manager" data-time="07:00 PM" data-label="Day closed" data-sun="0.97">
+  <div class="manager-bg"><img src="assets/img/night-rumi.jpg" alt="Rumi Darwaza, Lucknow, lit up at night"></div>
+  <div class="wrap">
+    <div class="manager-head">
+      <span class="time-tag mono light">07:00 PM &middot; Office</span>
+      <h2>While Lucknow lights up, the day is already summed up.</h2>
+      <p>The manager web panel shows every staff member, visit, order and stockist on one screen. One click exports it to Excel.</p>
+    </div>
+    <div class="browser" id="dashboard">
+      <div class="browser-bar"><i></i><i></i><i></i><span class="url mono">panel.fieldpulse.app/dashboard</span></div>
+      <div class="dash">
+        <aside class="dash-side">
+          <div class="role-switch" role="tablist">
+            <button class="on" data-role="admin">Admin</button><button data-role="asm">ASM</button><button data-role="staff">Staff</button>
+          </div>
+          <ul class="dash-menu"><li class="on">Today</li><li>Team</li><li>Visits</li><li>Orders</li><li>Stockists</li><li>Reports</li></ul>
+        </aside>
+        <div class="dash-main">
+          <div class="kpis" id="kpis"></div>
+          <div class="dash-row">
+            <div class="panel map-panel">
+              <div class="panel-h">Team on map <span class="mono" id="mapTime">19:00</span></div>
+              <svg id="teamMap" viewBox="0 0 400 260" role="img" aria-label="Map of staff positions in Lucknow"></svg>
+            </div>
+            <div class="panel">
+              <div class="panel-h">Visits by ASM</div>
+              <div class="bars" id="bars"></div>
+            </div>
+          </div>
+          <div class="panel">
+            <div class="panel-h">Stockist stock &amp; secondary sales <button class="btn-mini" id="exportBtn">Export Excel</button></div>
+            <div class="table-wrap"><table class="dtable" id="stockTable"></table></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 8. TRY THE APP ============ -->
+<section class="try" id="try" data-time="Any time" data-label="Try it" data-sun="0.5">
+  <div class="wrap try-grid">
+    <div class="chapter-copy">
+      <span class="time-tag mono">Your turn</span>
+      <h2>Tap through the app yourself.</h2>
+      <p>This is how your sales staff and ASMs will use it on their Android phones. Use the tabs at the bottom.</p>
+      <div class="try-tabs" id="tryTabs">
+        <button data-go="home" class="on">Home</button><button data-go="attendance">Attendance</button><button data-go="visit">Visit</button><button data-go="order">Order</button><button data-go="stock">Stock</button><button data-go="reminders">Follow-ups</button>
+      </div>
+    </div>
+    <div class="phone-stage">
+      <div class="phone big" id="tryPhone"><div class="phone-screen" data-screen="home" data-nav="1"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 9. TOMORROW 09:00 ============ -->
+<section class="tomorrow" id="tomorrow" data-time="09:00 AM" data-label="Tomorrow" data-sun="0.02">
+  <div class="wrap">
+    <span class="time-tag mono">Tomorrow &middot; 09:00 AM</span>
+    <h2>Same team. Full control from day one.</h2>
+    <div class="deliver">
+      <div class="deliver-card"><b>Android app</b><p>For sales staff and ASMs. Attendance, customers, visits, calls, follow-ups, photos, documents, signature, orders, stockist stock.</p></div>
+      <div class="deliver-card"><b>Manager web panel</b><p>Live team map, KPIs, visits, orders, stockist-wise stock, secondary sales, Excel export, user roles.</p></div>
+      <div class="deliver-card"><b>Secure backend</b><p>Separate login per user, role-based access, HTTPS only, daily backups. Full source code handed over.</p></div>
+    </div>
+    <div class="timeline">
+      <div class="tl-line"><span id="tlFill"></span></div>
+      <div class="tl-step"><b class="mono">Day 1-3</b><span>Login, roles, attendance, customers</span></div>
+      <div class="tl-step"><b class="mono">Day 4-7</b><span>Visits, calls, follow-ups, photos, docs, signature, orders</span></div>
+      <div class="tl-step"><b class="mono">Day 8-10</b><span>Stockist stock, dashboard, reports, final setup</span></div>
+    </div>
+    <p class="note">This is a clickable design demo with sample data. Names, shops and numbers are examples only.</p>
+  </div>
+  <footer class="credits">
+    <p>Photos: Wikimedia Commons &middot; Rumi Darwaza by Rishabhgpt and Sapna2020 (CC BY-SA 4.0) &middot; Kirana stores by &#2344;&#2350;&#2344; &#2349;&#2327;&#2340; (CC BY-SA 4.0) &middot; Kirana shop by Renzilde (CC BY-SA 3.0) &middot; Hazratganj by Mohit (CC BY-SA 3.0) &middot; Lucknow city by Mettle30 (CC BY-SA 4.0) &middot; warehouse photos: Unsplash.</p>
+    <p class="mono">FieldPulse demo &middot; 2026</p>
+  </footer>
+</section>
+
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="js/app.js"></script>
+<script type="module" src="js/chain3d.js"></script>
+</body>
+</html>
